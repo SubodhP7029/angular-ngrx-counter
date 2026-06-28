@@ -1,0 +1,139 @@
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.counter-shell {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.counter-card {
+  width: min(100%, 34rem);
+  padding: clamp(2rem, 7vw, 4rem);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1.5rem;
+  background: rgba(17, 24, 39, 0.78);
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.35);
+  text-align: center;
+  backdrop-filter: blur(18px);
+}
+
+.eyebrow {
+  margin: 0;
+  color: #a78bfa;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0.5rem 0;
+  font-size: clamp(2rem, 7vw, 3.25rem);
+  letter-spacing: -0.04em;
+}
+
+.intro {
+  margin: 0 auto;
+  max-width: 27rem;
+  color: #aeb8ca;
+  line-height: 1.6;
+}
+
+.count {
+  display: block;
+  margin: 2rem 0;
+  color: #f5f3ff;
+  font-size: clamp(5rem, 20vw, 8rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.controls,
+.set-count > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+button,
+input {
+  min-height: 3rem;
+  border: 0;
+  border-radius: 0.75rem;
+  font: inherit;
+}
+
+button {
+  padding: 0 1rem;
+  background: #30394b;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+  transition:
+    transform 140ms ease,
+    background 140ms ease;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: #414c61;
+}
+
+button.primary {
+  background: #7c3aed;
+}
+
+button.primary:hover {
+  background: #8b5cf6;
+}
+
+.set-count {
+  margin-top: 1.75rem;
+  text-align: left;
+}
+
+.set-count label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #cbd5e1;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.set-count > div {
+  grid-template-columns: 1fr auto;
+}
+
+input {
+  min-width: 0;
+  padding: 0 1rem;
+  background: #0f172a;
+  color: #fff;
+  outline: 1px solid #3b4559;
+}
+
+input:focus {
+  outline: 2px solid #8b5cf6;
+}
+
+.reset {
+  width: 100%;
+  margin-top: 0.75rem;
+  background: transparent;
+  color: #aeb8ca;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+@media (max-width: 28rem) {
+  .controls {
+    grid-template-columns: 1fr;
+  }
+}
